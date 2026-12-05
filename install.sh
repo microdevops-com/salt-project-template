@@ -299,8 +299,6 @@ elif [[ $2 = salt-ssh ]]; then
 	sed_inplace_salt-ssh $1/pillar/ufw_simple/ssh_from_salt-ssh_runners.sls
 fi
 
-rsync_with_delete pillar/microdevops-utils $1/pillar/microdevops-utils
-
 move_to_templated_dir $1/pillar/rsnapshot_backup/__CLIENT__ $1/pillar/rsnapshot_backup/${CLIENT}
 if [[ $2 = salt ]]; then
 	sed_inplace_common $1/pillar/rsnapshot_backup/${CLIENT}/salt_masters_local.sls
