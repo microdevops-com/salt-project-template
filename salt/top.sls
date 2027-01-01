@@ -26,6 +26,7 @@ base:
     - ufw
     - salt.minion
     - sysctl
+    - modprobe
     - ssh_keys
     - catch_server_mail
     - logrotate
