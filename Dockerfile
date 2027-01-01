@@ -3,7 +3,7 @@ FROM __DOCKER_IMAGE__
 SHELL ["/bin/bash", "-c"]
 
 ENV DEBIAN_FRONTEND=noninteractive
-ENV TZ="__ADMIN_TZ__"
+ENV TZ="__CONTAINER_TZ__"
 
 # Add salt repo and install salt-ssh
 # salt-minion added for --local pillar tests
