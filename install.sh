@@ -140,7 +140,7 @@ function sed_inplace_common () {
 		-e "s/__CLIENT_DOMAIN__/${CLIENT_DOMAIN}/g" \
 		-e "s/__SALT_VERSION__/${SALT_VERSION}/g" \
 		-e "s/__UFW__/${UFW}/g" \
-		-e "s#__ADMIN_TZ__#$(cat /etc/timezone)#g" \
+		-e "s#__CONTAINER_TZ__#${DEFAULT_TZ/_//}#g" \
 		-e "s/__DEV_RUNNER__/${DEV_RUNNER}/g" \
 		-e "s/__DOCKER_IMAGE__/${DOCKER_IMAGE}/g" \
 		$1
